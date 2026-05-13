@@ -180,8 +180,7 @@ Then deploy the project from the GitHub repository.
 
 ## Submission
 
-GitHub Repository: Add GitHub repository link here.
+GitHub Repository: (https://github.com/ruhiigupta/hintro-dashboard)
 
-Deployed Link: Add deployed Vercel link here.
+Deployed Link: (https://hintro-dashboard-iota.vercel.app)
 
-Video Walkthrough: Optional.
